@@ -5,9 +5,176 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:AgiGraph"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        <Ellipse HorizontalAlignment="Left" Height="71" Margin="347,122,0,0" Stroke="Black" VerticalAlignment="Top" Width="79"/>
+        Title="MainWindow" Height="700" Width="800">
+    <Grid Margin="16">
+        <Viewbox Stretch="Uniform" Margin="203,78,229,0" Height="259" VerticalAlignment="Top" d:IsHidden="True">
+            <Canvas Width="400" Height="400">
+                <Canvas.Resources>
+                    <!-- One 36-degree wedge, starting at twelve o'clock. -->
+                    <PathGeometry x:Key="WedgeGeometry"
+                                  Figures="M 200,200 L 200,10 A 190,190 0 0 1 311.679198,46.286771 Z"/>
+                    <Style TargetType="Path">
+                        <Setter Property="Data" Value="{StaticResource WedgeGeometry}"/>
+                        <Setter Property="Stroke" Value="Black"/>
+                        <Setter Property="StrokeThickness" Value="1"/>
+                        <Setter Property="StrokeLineJoin" Value="Round"/>
+                    </Style>
+                </Canvas.Resources>
 
+                <Path Fill="#FFCBEAFD"/>
+                <Path Fill="#FF7BEEE8" Canvas.Left="-45.951" Canvas.Top="-276.588" StrokeThickness="0.5" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <Path.RenderTransform>
+                        <TransformGroup>
+                            <ScaleTransform ScaleX="2" ScaleY="2"/>
+                            <SkewTransform/>
+                            <RotateTransform Angle="36"/>
+                            <TranslateTransform X="155.75365158350513" Y="-79.360449333484127"/>
+                        </TransformGroup>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="#FFB5F6B5" Canvas.Left="31.838" Canvas.Top="-49.146" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <Path.RenderTransform>
+                        <TransformGroup>
+                            <ScaleTransform ScaleX="1.2" ScaleY="1.2"/>
+                            <SkewTransform/>
+                            <RotateTransform Angle="72"/>
+                            <TranslateTransform X="328.40790438404122" Y="-52.014702134020183"/>
+                        </TransformGroup>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="YellowGreen">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="108" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="Khaki">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="144" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="Orange">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="180" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="#FFF79D93" Canvas.Left="44.871" Canvas.Top="279.015" StrokeThickness="0.5" HorizontalAlignment="Center" VerticalAlignment="Top">
+                    <Path.RenderTransform>
+                        <TransformGroup>
+                            <ScaleTransform ScaleX="2" ScaleY="2"/>
+                            <SkewTransform/>
+                            <RotateTransform Angle="-144.00000000000003"/>
+                            <TranslateTransform X="244.24634841649493" Y="479.3604493334841"/>
+                        </TransformGroup>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="LightPink">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="252" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="Plum">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="288" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="White" Stroke="{x:Null}">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="324" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Ellipse Height="16" Stroke="Black" Width="16" Fill="LightSkyBlue" HorizontalAlignment="Left" Canvas.Left="263" VerticalAlignment="Top"/>
+                <Ellipse Height="16" Stroke="Black" Width="16" Fill="LightSeaGreen" Canvas.Left="405" HorizontalAlignment="Left" VerticalAlignment="Top" Canvas.Top="35" RenderTransformOrigin="4.744,-3.114"/>
+                <Ellipse Height="16" Stroke="Black" Width="16" Fill="LightSteelBlue" Canvas.Left="148" HorizontalAlignment="Left" VerticalAlignment="Top" RenderTransformOrigin="-6.225,2.649" Canvas.Top="35"/>
+                <Ellipse Height="16" Stroke="Black" Width="16" Fill="LightGreen" Canvas.Left="365" RenderTransformOrigin="-6.225,2.649" Canvas.Top="192" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                <Ellipse Height="16" Stroke="Black" Width="16" Fill="Salmon" Canvas.Left="23" RenderTransformOrigin="-6.225,2.649" Canvas.Top="320" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            </Canvas>
+        </Viewbox>
+        <Viewbox Stretch="Uniform" Margin="221,116,247,0" Height="184" VerticalAlignment="Top">
+            <Canvas Width="400" Height="400">
+                <Canvas.Resources>
+                    <!-- One 36-degree wedge, starting at twelve o'clock. -->
+                    <PathGeometry x:Key="WedgeGeometry"
+                        Figures="M 200,200 L 200,10 A 190,190 0 0 1 311.679198,46.286771 Z"/>
+                    <Style TargetType="{x:Type Path}">
+                        <Setter Property="Data" Value="{StaticResource WedgeGeometry}"/>
+                        <Setter Property="Stroke" Value="Black"/>
+                        <Setter Property="StrokeThickness" Value="1"/>
+                        <Setter Property="StrokeLineJoin" Value="Round"/>
+                    </Style>
+                </Canvas.Resources>
+
+                <Path Fill="LightSkyBlue"/>
+                <Path Fill="LightSeaGreen">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="36" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="LightGreen">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="72" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="YellowGreen">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="108" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="Khaki">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="144" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="Orange">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="180" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="Salmon">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="216" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="LightPink">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="252" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="Plum">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="288" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path Fill="LightSteelBlue">
+                    <Path.RenderTransform>
+                        <RotateTransform Angle="324" CenterX="200" CenterY="200"/>
+                    </Path.RenderTransform>
+                </Path>
+                <TextBlock Height="44" TextWrapping="Wrap" Text="Mathematics" Width="182" HorizontalAlignment="Left" Canvas.Left="188" Canvas.Top="131" VerticalAlignment="Top" FontSize="24" RenderTransformOrigin="0.5,0.5" Foreground="Black" TextAlignment="Right">
+                    <TextBlock.RenderTransform>
+                        <TransformGroup>
+                            <ScaleTransform/>
+                            <SkewTransform/>
+                            <RotateTransform Angle="-31.207"/>
+                            <TranslateTransform/>
+                        </TransformGroup>
+                    </TextBlock.RenderTransform>
+                </TextBlock>
+                <TextBlock Height="44" TextWrapping="Wrap" Text="History" Width="145" HorizontalAlignment="Left" Canvas.Left="45" Canvas.Top="178" VerticalAlignment="Center" FontSize="24" RenderTransformOrigin="0.5,0.5" Foreground="Black">
+                    <TextBlock.RenderTransform>
+                        <TransformGroup>
+                            <ScaleTransform/>
+                            <SkewTransform/>
+                            <RotateTransform Angle="1.943"/>
+                            <TranslateTransform/>
+                        </TransformGroup>
+                    </TextBlock.RenderTransform>
+                </TextBlock>
+            </Canvas>
+        </Viewbox>
+        <Viewbox Stretch="Uniform" Margin="221,116,247,0" Height="184" VerticalAlignment="Top" d:IsHidden="True">
+            <Canvas Width="400" Height="400">
+                <Ellipse Height="390" Stroke="Black" Width="400" Fill="White" StrokeThickness="0.3" HorizontalAlignment="Left" VerticalAlignment="Top" Canvas.Top="10"/>
+            </Canvas>
+        </Viewbox>
     </Grid>
 </Window>
