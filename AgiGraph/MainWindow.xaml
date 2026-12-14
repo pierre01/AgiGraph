@@ -98,6 +98,82 @@
                             <RotateTransform Angle="324" CenterX="200" CenterY="200"/>
                         </Path.RenderTransform>
                     </Path>
+                    <!-- Center labels on the original wedge bisectors; flip the left half for readability. -->
+                    <Canvas IsHitTestVisible="False">
+                        <Canvas.Resources>
+                            <Style TargetType="Viewbox">
+                                <Setter Property="Width" Value="116"/>
+                                <Setter Property="Height" Value="28"/>
+                                <Setter Property="Stretch" Value="Uniform"/>
+                                <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
+                            </Style>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="FontSize" Value="24"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="Foreground" Value="Black"/>
+                            </Style>
+                        </Canvas.Resources>
+                        <Viewbox Canvas.Left="180.627124" Canvas.Top="67.117935">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="-72"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Math"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="243.127124" Canvas.Top="112.526843">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="-36"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Comp Sci"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="267.000000" Canvas.Top="186.000000">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="0"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Language"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="243.127124" Canvas.Top="259.473157">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="36"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Law"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="180.627124" Canvas.Top="304.882065">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="72"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Biology"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="103.372876" Canvas.Top="304.882065">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="-72"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Economics"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="40.872876" Canvas.Top="259.473157">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="-36"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="History"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="17.000000" Canvas.Top="186.000000">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="0"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Geography"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="40.872876" Canvas.Top="112.526843">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="36"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Craft &amp; Trade"/>
+                        </Viewbox>
+                        <Viewbox Canvas.Left="103.372876" Canvas.Top="67.117935">
+                            <Viewbox.RenderTransform>
+                                <RotateTransform Angle="72"/>
+                            </Viewbox.RenderTransform>
+                            <TextBlock Text="Music/Visuals"/>
+                        </Viewbox>
+                    </Canvas>
                     <!-- Each marker lies on its wedge's bisector, with a small gap from the rim. -->
                     <Ellipse x:Name="MathematicsCircle" Fill="{StaticResource MathematicsBrush}" Canvas.Left="253.730450" Canvas.Top="-2.064473"/>
                     <Ellipse x:Name="ComputerScienceCircle" Fill="{StaticResource ComputerScienceBrush}" Canvas.Left="355.230450" Canvas.Top="71.679594"/>
@@ -121,7 +197,7 @@
                         <Setter Property="VerticalAlignment" Value="Center"/>
                         <Setter Property="Margin" Value="4,6"/>
                         <Setter Property="Minimum" Value="0"/>
-                        <Setter Property="Maximum" Value="100"/>
+                        <Setter Property="Maximum" Value="200"/>
                         <Setter Property="TickFrequency" Value="1"/>
                         <Setter Property="IsSnapToTickEnabled" Value="True"/>
                     </Style>
@@ -145,7 +221,7 @@
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
                 <TextBlock Grid.Column="0" Text="Subject" FontWeight="SemiBold" Margin="5"/>
-                <TextBlock Grid.Column="1" Text="Marker 0–100" FontWeight="SemiBold" Margin="4,5"/>
+                <TextBlock Grid.Column="1" Text="Marker 0–200" FontWeight="SemiBold" Margin="4,5"/>
                 <TextBlock Grid.Column="2" Text="Radius 1–3" FontWeight="SemiBold" Margin="4,5"/>
                 <Label Grid.Row="1" Content="Mathematics" Target="{Binding ElementName=MathematicsSlider}"/>
                 <Slider Grid.Row="1" x:Name="MathematicsSlider"/>
