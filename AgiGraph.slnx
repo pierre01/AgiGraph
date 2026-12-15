@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="AgiGraph/AgiGraph.csproj" />
+  <Project Path="GrokTts/GrokTts.csproj" Id="4ebed8df-ee10-474d-aa85-f7ef21490645" />
 </Solution>
