@@ -1,0 +1,53 @@
+
+AGI
+
+Turing Definition
+
+A machine that can converse indistinguishably from a human.
+
+Passed
+
+Legg's definition 
+
+Intelligence measures an agent's ability to achieve goals in a wide range of environments.
+
+This is where we are going to start from.
+
+For this example I will use a subset of Domains/Environment Goals/Achievements - Using a human who we might call a "Polymath", meaning their knowledge is even across Domains (a well rounded smart person) so I picked some subjects to compare:
+ 
+"Mathematics, Computer Science, Language, Law, Biology, Economics, History, Geography, Craft & Trade, Music & visuals"
+
+
+OpenAI / Microsoft AGI agreement
+
+The economic definition — "highly autonomous systems that outperform humans at most economically valuable work" — was written by OpenAI itself, first published in its charter in April 2018. It then appeared verbatim in the 2019 Microsoft-OpenAI partnership agreement, which only became public in 2026 as a trial exhibit in the Musk v. Altman case.
+
+But the counter is that AGI was never meant to be a polymath test. It was meant to be a generalist test — a system that can pick up a new domain it wasn't trained on and get competent fast, the way a human does.
+
+
+Strongest
+
+Mathematics: excellent at competition problems and proofs in known territory, stonger everyday at research-level conjectures. (By the end of 2024 solved conjectures by humans were 119 (since 1880, most of the were a lifetime research) In a single year in 2025 it goes up to 184
+Computer science: possibly its best field, both in theory and in practice.
+Linguistics and languages: grammar, etymology and translation across dozens of languages; weaker in low-resource languages. (fluent in 150 languages with a grammar of 200K concepts (words)   
+Law: strong on doctrine, reasoning and drafting, but can misstate or invent case citations.
+Medicine (knowledge): passes licensing exams and is strong on diagnostic reasoning from textbook cases.
+Philosophy: knows the arguments, traditions and positions in depth, and lays out the shape of a debate well.
+
+Solid but uneven
+
+Physics: good at standard problems and concepts; it stumbles on careful physical intuition such as the sign of a quantity, a hidden assumption, or a limiting case.
+Chemistry: fine on theory; weaker on the details of reaction mechanisms and anything that depends on spatial structure.
+Biology: broad and fluent, though the field changes quickly and the model's knowledge freezes at its cutoff date.
+Economics and finance: strong on models and theory; forecasting is no better than an expert's.
+History: wide coverage of major events; more errors on obscure dates, names and local history, and a Western-centric slant.
+
+Weakest
+
+Geography and spatial reasoning: knows facts, but is poor at mental maps, routes and relative positions.
+Experimental and lab sciences: knows the protocols, not how they behave at the bench.
+Music and the visual arts: fine on theory and history, limited at judging or making work with real aesthetic depth.
+Local and tacit knowledge: craft, trade know-how, and anything rarely written down.
+Recent knowledge: anything after its training cutoff unless it can search.
+
+The pattern: AI is strongest where knowledge is mostly written down and can be checked symbolically, and weakest where it lives in bodies, places, practice and taste. That echoes your domain-driven-design point. It handles the explicit language of a field well, but the tacit language experts share only with each other is still mostly out of reach.

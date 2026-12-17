@@ -214,6 +214,8 @@
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
                 </Grid.RowDefinitions>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto"/>
@@ -226,73 +228,81 @@
                 <Label Grid.Row="1" Content="Mathematics" Target="{Binding ElementName=MathematicsSlider}"/>
                 <Slider Grid.Row="1" x:Name="MathematicsSlider"/>
                 <Slider Grid.Row="1" Grid.Column="2" x:Name="MathematicsGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Mathematics: wedge radius multiplier"/>
                 <Label Grid.Row="2" Content="Computer Science" Target="{Binding ElementName=ComputerScienceSlider}"/>
                 <Slider Grid.Row="2" x:Name="ComputerScienceSlider"/>
                 <Slider Grid.Row="2" Grid.Column="2" x:Name="ComputerScienceGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Computer Science: wedge radius multiplier"/>
                 <Label Grid.Row="3" Content="Language" Target="{Binding ElementName=LanguageSlider}"/>
                 <Slider Grid.Row="3" x:Name="LanguageSlider"/>
                 <Slider Grid.Row="3" Grid.Column="2" x:Name="LanguageGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Language: wedge radius multiplier"/>
                 <Label Grid.Row="4" Content="Law" Target="{Binding ElementName=LawSlider}"/>
                 <Slider Grid.Row="4" x:Name="LawSlider"/>
                 <Slider Grid.Row="4" Grid.Column="2" x:Name="LawGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Law: wedge radius multiplier"/>
                 <Label Grid.Row="5" Content="Biology" Target="{Binding ElementName=BiologySlider}"/>
                 <Slider Grid.Row="5" x:Name="BiologySlider"/>
                 <Slider Grid.Row="5" Grid.Column="2" x:Name="BiologyGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Biology: wedge radius multiplier"/>
                 <Label Grid.Row="6" Content="Economics" Target="{Binding ElementName=EconomicsSlider}"/>
                 <Slider Grid.Row="6" x:Name="EconomicsSlider"/>
                 <Slider Grid.Row="6" Grid.Column="2" x:Name="EconomicsGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Economics: wedge radius multiplier"/>
                 <Label Grid.Row="7" Content="History" Target="{Binding ElementName=HistorySlider}"/>
                 <Slider Grid.Row="7" x:Name="HistorySlider"/>
                 <Slider Grid.Row="7" Grid.Column="2" x:Name="HistoryGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="History: wedge radius multiplier"/>
                 <Label Grid.Row="8" Content="Geography" Target="{Binding ElementName=GeographySlider}"/>
                 <Slider Grid.Row="8" x:Name="GeographySlider"/>
                 <Slider Grid.Row="8" Grid.Column="2" x:Name="GeographyGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Geography: wedge radius multiplier"/>
                 <Label Grid.Row="9" Content="Craft &amp; Trade" Target="{Binding ElementName=CraftAndTradeSlider}"/>
                 <Slider Grid.Row="9" x:Name="CraftAndTradeSlider"/>
                 <Slider Grid.Row="9" Grid.Column="2" x:Name="CraftAndTradeGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Craft &amp; Trade: wedge radius multiplier"/>
                 <Label Grid.Row="10" Content="Music &amp; visuals" Target="{Binding ElementName=MusicAndVisualsSlider}"/>
                 <Slider Grid.Row="10" x:Name="MusicAndVisualsSlider"/>
                 <Slider Grid.Row="10" Grid.Column="2" x:Name="MusicAndVisualsGrowthSlider"
-                        Minimum="1" Maximum="3" Value="1.5" TickFrequency="0.1"
+                        Minimum="1" Maximum="3" Value="1" TickFrequency="0.1"
                         SmallChange="0.1" LargeChange="0.5"
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Music &amp; visuals: wedge radius multiplier"/>
+                <StackPanel Grid.Row="11" Grid.ColumnSpan="3" Orientation="Horizontal" Margin="4,12,4,0">
+                    <Button Content="Save settings" Click="SaveSettings_Click" Padding="12,5" Margin="0,0,8,0"
+                            ToolTip="Save all slider positions for the next startup"/>
+                    <Button Content="Reset" Click="ResetSliders_Click" Padding="12,5"
+                            ToolTip="Reset markers to 0 and radii to 1. Save settings to keep these defaults."/>
+                </StackPanel>
+                <TextBlock x:Name="SettingsStatus" Grid.Row="12" Grid.ColumnSpan="3"
+                           Margin="4,8,4,0" TextWrapping="Wrap"/>
             </Grid>
         </ScrollViewer>
         <UniformGrid Columns="2" Width="400" HorizontalAlignment="Center"

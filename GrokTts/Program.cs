@@ -30,7 +30,7 @@ public class GrokTtsExample
         await GenerateSpeechAsync(
             text: text,
             outputPath: "speech.wav",
-            speed: 1.1f          // 0.7 – 1.5, 1.0 = normal
+            speed: 1.0f          // 0.7 – 1.5, 1.0 = normal
         );
 
         Console.WriteLine("Saved speech.wav");

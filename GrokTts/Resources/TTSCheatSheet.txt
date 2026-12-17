@@ -1,0 +1,31 @@
+Inline effects (place them between words or sentences; they don’t wrap text):
+
+[pause] — short pause
+[long-pause] — longer pause
+[breath]
+[inhale]
+[exhale]
+[sigh]
+[laugh]
+[chuckle]
+[giggle]
+[cry]
+[tsk]
+[tongue-click]
+[lip-smack]
+[hum-tune]
+
+Wrapping tags (place around the words or phrases you want affected):
+
+<soft> … </soft>
+<whisper> … </whisper>
+<loud> … </loud>
+<emphasis> … </emphasis>
+<slow> … </slow>
+<fast> … </fast>
+<higher-pitch> … </higher-pitch>
+<lower-pitch> … </lower-pitch>
+<build-intensity> … </build-intensity>
+<decrease-intensity> … </decrease-intensity>
+<sing-song> … </sing-song>
+<singing> … </singing>
