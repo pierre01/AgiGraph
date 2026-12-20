@@ -296,7 +296,8 @@
                         AutoToolTipPlacement="TopLeft" AutoToolTipPrecision="1"
                         ToolTip="Music &amp; visuals: wedge radius multiplier"/>
                 <StackPanel Grid.Row="11" Grid.ColumnSpan="3" Orientation="Horizontal" Margin="4,12,4,0">
-                    <Button Content="Save settings" Click="SaveSettings_Click" Padding="12,5" Margin="0,0,8,0"
+                    <Button x:Name="SaveSettingsButton" Content="Save settings" IsEnabled="False"
+                            Click="SaveSettings_Click" Padding="12,5" Margin="0,0,8,0"
                             ToolTip="Save all slider positions for the next startup"/>
                     <Button Content="Reset" Click="ResetSliders_Click" Padding="12,5"
                             ToolTip="Reset markers to 0 and radii to 1. Save settings to keep these defaults."/>

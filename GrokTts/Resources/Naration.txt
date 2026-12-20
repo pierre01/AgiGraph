@@ -1,11 +1,17 @@
 
-AGI
+The truth about AGI and the lies that made it a mirage
+
+I can still hear my kids screaming in the back of the car "Are we there yet?" as we drove to the beach. I can still hear the echo of my own voice, "No, not yet." The long coastal road, made it an even more torturing mirage, waves and beaches were at an arm's length.
+
+AGI, Artificial General Intelligence, is a mirage. Everyone agrees, Elon Musk said it too, we are in the singularity (point at which technological progress, driven by recursively self-improving AI, becomes so rapid and unpredictable that human control or comprehension is lost.).
+But Interestingly, AGI was supposed to be its precursor, stays defensively unachieved.
+
 
 Turing Definition
 
 A machine that can converse indistinguishably from a human.
 
-Passed
+This definition was passed years ago (Turing Test).
 
 Legg's definition 
 
@@ -13,21 +19,59 @@ Intelligence measures an agent's ability to achieve goals in a wide range of env
 
 This is where we are going to start from.
 
-For this example I will use a subset of Domains/Environment Goals/Achievements - Using a human who we might call a "Polymath", meaning their knowledge is even across Domains (a well rounded smart person) so I picked some subjects to compare:
- 
+For this example I will use a subset of Domains/Environment Capabilities/Achievements - so I picked some subjects to compare:
+We will start with a human who we might call a "Polymath", meaning their knowledge is even across Domains (what we would call a well rounded smart person) 
+
 "Mathematics, Computer Science, Language, Law, Biology, Economics, History, Geography, Craft & Trade, Music & visuals"
+
+
+
+Now let's look at the experts in each of the domains and see how they compare to our polymath renaissance man.
+
+Mathematics: is a subject with its own language, and experts who dedicate their life researching a particular conjecture.
+
+Computer science:
+ is a subject with many languages, levels of expertises and touch most domains.
+
+Linguistics and languages: grammar, etymology and translation across dozens of languages...
+
+Law: Subspecialties
+
+Mathematics: excellent at competition problems and proofs in known territory, stronger everyday at research-level conjectures. (By the end of 2024 solved conjectures by humans were 119 (since 1880, most of they were a lifetime research) In a single year in 2025 it goes up to 184 and then 2026: 333 more than humans solved since 1880 )
+
+Computer science:
+ possibly its best field, both in theory and in practice.
+Linguistics and languages: grammar, etymology and translation across dozens of languages; weaker in low-resource languages. (fluent in 150 languages with a grammar of 200K concepts (words)   
+Law: strong on doctrine, reasoning and drafting, but can misstate or invent case citations.
+
 
 
 OpenAI / Microsoft AGI agreement
 
 The economic definition — "highly autonomous systems that outperform humans at most economically valuable work" — was written by OpenAI itself, first published in its charter in April 2018. It then appeared verbatim in the 2019 Microsoft-OpenAI partnership agreement, which only became public in 2026 as a trial exhibit in the Musk v. Altman case.
 
+The ambiguity of economic value
+Consider an AI that independently discovers a fundamental mathematical principle. Its economic value might not become apparent for another fifty years.
+
+Number theory, for instance, was pursued for centuries largely for its intellectual significance before becoming foundational to modern cryptography.
+
+The intelligence required to make those discoveries has not retrospectively increased because commercial applications were eventually found.
+
+This introduces several additional variables into the definition of AGI:
+- Temporal bias: immediate commercial value versus future economic potential.
+- Commercial bias: monetizable activities versus fundamental discoveries.
+- Sectoral bias: the relative valuation of medicine, finance, engineering, education and scientific research.
+- Granularity bias: whether protein folding is considered one task or millions of distinct problems.
+- Attribution bias: whether economic value is attributed to the original discovery or its subsequent commercialization.
+- Societal bias: whether unpaid caregiving, education, ethical reasoning and other socially valuable activities receive adequate recognition.
+The mathematical weakness of the definition
+
 But the counter is that AGI was never meant to be a polymath test. It was meant to be a generalist test — a system that can pick up a new domain it wasn't trained on and get competent fast, the way a human does.
 
 
 Strongest
 
-Mathematics: excellent at competition problems and proofs in known territory, stonger everyday at research-level conjectures. (By the end of 2024 solved conjectures by humans were 119 (since 1880, most of the were a lifetime research) In a single year in 2025 it goes up to 184
+Mathematics: excellent at competition problems and proofs in known territory, stronger everyday at research-level conjectures. (By the end of 2024 solved conjectures by humans were 119 (since 1880, most of they were a lifetime research) In a single year in 2025 it goes up to 184 and then 2026: 333 more than humans solved since 1880 )
 Computer science: possibly its best field, both in theory and in practice.
 Linguistics and languages: grammar, etymology and translation across dozens of languages; weaker in low-resource languages. (fluent in 150 languages with a grammar of 200K concepts (words)   
 Law: strong on doctrine, reasoning and drafting, but can misstate or invent case citations.

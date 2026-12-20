@@ -4,6 +4,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Shapes;
+using System.Windows.Threading;
 
 namespace AgiGraph
 {
@@ -16,6 +17,7 @@ namespace AgiGraph
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
             "AgiGraph", "settings.json");
         private readonly Dictionary<Slider, double> defaultSliderValues;
+        private readonly DispatcherTimer savedMessageTimer = new() { Interval = TimeSpan.FromSeconds(2) };
         private bool restoreMaximized;
         private string WindowSettingsPath => System.IO.Path.Combine(
             System.IO.Path.GetDirectoryName(settingsPath)!, "window.json");
@@ -34,6 +36,15 @@ namespace AgiGraph
             defaultSliderValues = controllers.Children.OfType<Slider>()
                 .ToDictionary(slider => slider, slider => slider.Value);
             LoadSliderSettings();
+            foreach (var slider in defaultSliderValues.Keys)
+                slider.ValueChanged += (_, _) => SaveSettingsButton.IsEnabled = true;
+
+            savedMessageTimer.Tick += (_, _) =>
+            {
+                savedMessageTimer.Stop();
+                SettingsStatus.Text = string.Empty;
+            };
+            Closed += (_, _) => savedMessageTimer.Stop();
 
             ConnectSlider(MathematicsSlider, MathematicsCircle);
             ConnectSlider(ComputerScienceSlider, ComputerScienceCircle);
@@ -142,6 +153,7 @@ namespace AgiGraph
 
         private void SaveSettings_Click(object sender, RoutedEventArgs e)
         {
+            savedMessageTimer.Stop();
             try
             {
                 var values = defaultSliderValues.Keys.ToDictionary(slider => slider.Name, slider => slider.Value);
@@ -149,7 +161,9 @@ namespace AgiGraph
                 string temporaryPath = settingsPath + ".tmp";
                 File.WriteAllText(temporaryPath, JsonSerializer.Serialize(values, new JsonSerializerOptions { WriteIndented = true }));
                 File.Move(temporaryPath, settingsPath, overwrite: true);
+                SaveSettingsButton.IsEnabled = false;
                 SettingsStatus.Text = "Slider positions saved.";
+                savedMessageTimer.Start();
             }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
             {
@@ -159,6 +173,7 @@ namespace AgiGraph
 
         private void ResetSliders_Click(object sender, RoutedEventArgs e)
         {
+            savedMessageTimer.Stop();
             foreach (var (slider, value) in defaultSliderValues)
                 slider.Value = value;
 
@@ -207,22 +222,13 @@ namespace AgiGraph
             circle.RenderTransform = offset;
 
             slider.ValueChanged += (_, _) => UpdatePosition();
-            Chart.SizeChanged += (_, _) => UpdatePosition();
+            UpdatePosition();
 
             void UpdatePosition()
             {
-                if (Chart.ActualHeight == 0)
-                    return;
-
-                // Undo the uniform Viewbox scale so each step moves one WPF pixel.
-                double scale = canvas.TransformToAncestor(Chart)
-                    .TransformBounds(new Rect(0, 0, 1, 1)).Width;
-                if (scale == 0)
-                    return;
-
-                double distance = slider.Value / scale;
-                offset.X = direction.X * distance;
-                offset.Y = direction.Y * distance;
+                // Use chart coordinates so the Viewbox scales marker distances with the wedges.
+                offset.X = direction.X * slider.Value;
+                offset.Y = direction.Y * slider.Value;
             }
         }
     }

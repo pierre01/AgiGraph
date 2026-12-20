@@ -10,7 +10,9 @@ public class GrokTtsExample
 {
     private const string ApiUrl = "https://api.x.ai/v1/tts";
     private  static string ApiKey = "";          // ← replace
-    private const string VoiceId = "snzvf6imnec8";     // ← 8-char ID
+    //private const string VoiceId = "snzvf6imnec8";     // Pierre Custom Voice ID
+    private const string VoiceId = "eve";     // Female Voice ID
+    //private const string VoiceId = "zagan";     // Male Voice ID
 
     public static async Task Main()
     {
