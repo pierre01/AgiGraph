@@ -3,6 +3,7 @@ using System.Text.Json;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
+using System.Windows.Media.Animation;
 using System.Windows.Shapes;
 using System.Windows.Threading;
 
@@ -19,14 +20,35 @@ namespace AgiGraph
         private readonly Dictionary<Slider, double> defaultSliderValues;
         private readonly DispatcherTimer savedMessageTimer = new() { Interval = TimeSpan.FromSeconds(2) };
         private bool restoreMaximized;
+        private readonly SubjectStep[] revealSteps;
+        private readonly Dictionary<Slider, double> sliderSettings;
+        private readonly Dictionary<Slider, System.Windows.Shapes.Path> growthWedges = new();
+        private int TotalSteps => revealSteps.Length * 4;
+        private int visibleStepCount;
+        private bool isStepAnimating;
         private string WindowSettingsPath => System.IO.Path.Combine(
             System.IO.Path.GetDirectoryName(settingsPath)!, "window.json");
 
         private sealed record WindowPlacement(double Left, double Top, double Width, double Height, bool Maximized);
+        private sealed record SubjectStep(UIElement Wedge, UIElement Label, Ellipse Circle,
+            Slider MarkerSlider, Slider RadiusSlider);
 
         public MainWindow()
         {
             InitializeComponent();
+            revealSteps =
+            [
+                new(MathematicsWedge, MathematicsTextBlock, MathematicsCircle, MathematicsSlider, MathematicsGrowthSlider),
+                new(ComputerScienceWedge, ComputerScienceTextBlock, ComputerScienceCircle, ComputerScienceSlider, ComputerScienceGrowthSlider),
+                new(LanguageWedge, LanguageTextBlock, LanguageCircle, LanguageSlider, LanguageGrowthSlider),
+                new(LawWedge, LawTextBlock, LawCircle, LawSlider, LawGrowthSlider),
+                new(BiologyWedge, BiologyTextBlock, BiologyCircle, BiologySlider, BiologyGrowthSlider),
+                new(EconomicsWedge, EconomicsTextBlock, EconomicsCircle, EconomicsSlider, EconomicsGrowthSlider),
+                new(HistoryWedge, HistoryTextBlock, HistoryCircle, HistorySlider, HistoryGrowthSlider),
+                new(GeographyWedge, GeographyTextBlock, GeographyCircle, GeographySlider, GeographyGrowthSlider),
+                new(CraftAndTradeWedge, CraftAndTradeTextBlock, CraftAndTradeCircle, CraftAndTradeSlider, CraftAndTradeGrowthSlider),
+                new(MusicAndVisualsWedge, MusicAndVisualsTextBlock, MusicAndVisualsCircle, MusicAndVisualsSlider, MusicAndVisualsGrowthSlider)
+            ];
             LoadWindowSettings();
             StateChanged += (_, _) =>
             {
@@ -36,8 +58,17 @@ namespace AgiGraph
             defaultSliderValues = controllers.Children.OfType<Slider>()
                 .ToDictionary(slider => slider, slider => slider.Value);
             LoadSliderSettings();
+            sliderSettings = defaultSliderValues.Keys.ToDictionary(slider => slider, slider => slider.Value);
             foreach (var slider in defaultSliderValues.Keys)
-                slider.ValueChanged += (_, _) => SaveSettingsButton.IsEnabled = true;
+                slider.Value = slider.Minimum;
+            foreach (var slider in defaultSliderValues.Keys)
+                slider.ValueChanged += (_, _) =>
+                {
+                    if (isStepAnimating)
+                        return;
+                    sliderSettings[slider] = slider.Value;
+                    SaveSettingsButton.IsEnabled = true;
+                };
 
             savedMessageTimer.Tick += (_, _) =>
             {
@@ -67,6 +98,90 @@ namespace AgiGraph
             ConnectGrowthSlider(GeographyGrowthSlider, GeographyWedge);
             ConnectGrowthSlider(CraftAndTradeGrowthSlider, CraftAndTradeWedge);
             ConnectGrowthSlider(MusicAndVisualsGrowthSlider, MusicAndVisualsWedge);
+        }
+
+        private void Next_Click(object sender, RoutedEventArgs e) => AnimateStep(forward: true);
+
+        private void Back_Click(object sender, RoutedEventArgs e) => AnimateStep(forward: false);
+
+        private void AnimateStep(bool forward)
+        {
+            if (isStepAnimating || (forward ? visibleStepCount == TotalSteps : visibleStepCount == 0))
+                return;
+
+            isStepAnimating = true;
+            int stepIndex = forward ? visibleStepCount : visibleStepCount - 1;
+            var storyboard = new Storyboard();
+            var finalValues = new List<(UIElement Element, DependencyProperty Property, double Value)>();
+            void Animate(UIElement element, DependencyProperty property, double target)
+            {
+                var animation = new DoubleAnimation
+                {
+                    From = (double)element.GetValue(property),
+                    To = target,
+                    Duration = TimeSpan.FromSeconds(0.5)
+                };
+                Storyboard.SetTarget(animation, element);
+                Storyboard.SetTargetProperty(animation, new PropertyPath(property));
+                storyboard.Children.Add(animation);
+                finalValues.Add((element, property, target));
+            }
+
+            if (stepIndex < revealSteps.Length)
+            {
+                var subject = revealSteps[stepIndex];
+                Animate(subject.Wedge, OpacityProperty, forward ? 1 : 0);
+                Animate(subject.Label, OpacityProperty, forward ? 1 : 0);
+            }
+            else
+            {
+                int detailIndex = stepIndex - revealSteps.Length;
+                var subject = revealSteps[detailIndex / 3];
+                switch (detailIndex % 3)
+                {
+                    case 0:
+                        if (forward)
+                            subject.MarkerSlider.Value = subject.MarkerSlider.Minimum;
+                        Animate(subject.Circle, OpacityProperty, forward ? 1 : 0);
+                        break;
+                    case 1:
+                        Animate(subject.MarkerSlider, Slider.ValueProperty,
+                            forward ? sliderSettings[subject.MarkerSlider] : subject.MarkerSlider.Minimum);
+                        break;
+                    case 2:
+                        if (forward)
+                            subject.RadiusSlider.Value = subject.RadiusSlider.Minimum;
+                        Animate(growthWedges[subject.RadiusSlider], OpacityProperty, forward ? 1 : 0);
+                        Animate(subject.RadiusSlider, Slider.ValueProperty,
+                            forward ? sliderSettings[subject.RadiusSlider] : subject.RadiusSlider.Minimum);
+                        break;
+                }
+            }
+
+            BackButton.IsEnabled = false;
+            NextButton.IsEnabled = false;
+            foreach (var slider in defaultSliderValues.Keys)
+                slider.IsEnabled = false;
+            bool completionHandled = false;
+            storyboard.Completed += (_, _) =>
+            {
+                // Removing the storyboard can trigger another completion notification.
+                // Commit each navigation step only once.
+                if (completionHandled)
+                    return;
+                completionHandled = true;
+
+                foreach (var (element, property, value) in finalValues)
+                    element.SetValue(property, value);
+                storyboard.Remove(this);
+                visibleStepCount += forward ? 1 : -1;
+                isStepAnimating = false;
+                BackButton.IsEnabled = visibleStepCount > 0;
+                NextButton.IsEnabled = visibleStepCount < TotalSteps;
+                foreach (var slider in defaultSliderValues.Keys)
+                    slider.IsEnabled = true;
+            };
+            storyboard.Begin(this, isControllable: true);
         }
 
         private void LoadWindowSettings()
@@ -156,7 +271,8 @@ namespace AgiGraph
             savedMessageTimer.Stop();
             try
             {
-                var values = defaultSliderValues.Keys.ToDictionary(slider => slider.Name, slider => slider.Value);
+                // Playback positions are temporary; save the intended destinations.
+                var values = sliderSettings.ToDictionary(pair => pair.Key.Name, pair => pair.Value);
                 Directory.CreateDirectory(System.IO.Path.GetDirectoryName(settingsPath)!);
                 string temporaryPath = settingsPath + ".tmp";
                 File.WriteAllText(temporaryPath, JsonSerializer.Serialize(values, new JsonSerializerOptions { WriteIndented = true }));
@@ -173,9 +289,14 @@ namespace AgiGraph
 
         private void ResetSliders_Click(object sender, RoutedEventArgs e)
         {
+            if (isStepAnimating)
+                return;
             savedMessageTimer.Stop();
             foreach (var (slider, value) in defaultSliderValues)
+            {
+                sliderSettings[slider] = value;
                 slider.Value = value;
+            }
 
             SettingsStatus.Text = "Defaults restored. Save settings to use them at startup.";
         }
@@ -197,6 +318,7 @@ namespace AgiGraph
                 RenderTransform = transforms
             };
             BackgroundWedges.Children.Add(wedge);
+            growthWedges.Add(slider, wedge);
 
             slider.ValueChanged += (_, _) => UpdateSize();
             UpdateSize();

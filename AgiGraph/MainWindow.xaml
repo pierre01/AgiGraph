@@ -36,12 +36,14 @@
                         <PathGeometry x:Key="WedgeGeometry"
                         Figures="M 200,200 L 200,10 A 190,190 0 0 1 311.679198,46.286771 Z"/>
                         <Style TargetType="{x:Type Path}">
+                            <Setter Property="Opacity" Value="0"/>
                             <Setter Property="Data" Value="{StaticResource WedgeGeometry}"/>
                             <Setter Property="Stroke" Value="Black"/>
                             <Setter Property="StrokeThickness" Value="1"/>
                             <Setter Property="StrokeLineJoin" Value="Round"/>
                         </Style>
                         <Style TargetType="{x:Type Ellipse}">
+                            <Setter Property="Opacity" Value="0"/>
                             <Setter Property="Width" Value="18"/>
                             <Setter Property="Height" Value="18"/>
                             <Setter Property="Stroke" Value="Black"/>
@@ -101,78 +103,69 @@
                     <!-- Center labels on the original wedge bisectors; flip the left half for readability. -->
                     <Canvas IsHitTestVisible="False">
                         <Canvas.Resources>
-                            <Style TargetType="Viewbox">
+                            <Style TargetType="TextBlock">
+                                <Setter Property="Opacity" Value="0"/>
                                 <Setter Property="Width" Value="116"/>
                                 <Setter Property="Height" Value="28"/>
-                                <Setter Property="Stretch" Value="Uniform"/>
                                 <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
-                            </Style>
-                            <Style TargetType="TextBlock">
-                                <Setter Property="FontSize" Value="24"/>
+                                <Setter Property="TextAlignment" Value="Center"/>
+                                <Setter Property="LineHeight" Value="28"/>
+                                <Setter Property="LineStackingStrategy" Value="BlockLineHeight"/>
+                                <Setter Property="FontSize" Value="16"/>
                                 <Setter Property="FontWeight" Value="SemiBold"/>
                                 <Setter Property="Foreground" Value="Black"/>
                             </Style>
                         </Canvas.Resources>
-                        <Viewbox Canvas.Left="180.627124" Canvas.Top="67.117935">
-                            <Viewbox.RenderTransform>
+                        <TextBlock x:Name="MathematicsTextBlock" Canvas.Left="180.627124" Canvas.Top="67.117935" Text="Math">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="-72"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Math"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="243.127124" Canvas.Top="112.526843">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="ComputerScienceTextBlock" Canvas.Left="243.127124" Canvas.Top="112.526843" Text="Comp Sci">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="-36"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Comp Sci"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="267.000000" Canvas.Top="186.000000">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="LanguageTextBlock" Canvas.Left="267.000000" Canvas.Top="186.000000" Text="Language">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="0"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Language"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="243.127124" Canvas.Top="259.473157">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="LawTextBlock" Canvas.Left="243.127124" Canvas.Top="259.473157" Text="Law">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="36"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Law"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="180.627124" Canvas.Top="304.882065">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="BiologyTextBlock" Canvas.Left="180.627124" Canvas.Top="304.882065" Text="Biology">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="72"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Biology"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="103.372876" Canvas.Top="304.882065">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="EconomicsTextBlock" Canvas.Left="103.372876" Canvas.Top="304.882065" Text="Economics">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="-72"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Economics"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="40.872876" Canvas.Top="259.473157">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="HistoryTextBlock" Canvas.Left="40.872876" Canvas.Top="259.473157" Text="History">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="-36"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="History"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="17.000000" Canvas.Top="186.000000">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="GeographyTextBlock" Canvas.Left="17.000000" Canvas.Top="186.000000" Text="Geography">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="0"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Geography"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="40.872876" Canvas.Top="112.526843">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="CraftAndTradeTextBlock" Canvas.Left="40.872876" Canvas.Top="112.526843" Text="Craft &amp; Trade">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="36"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Craft &amp; Trade"/>
-                        </Viewbox>
-                        <Viewbox Canvas.Left="103.372876" Canvas.Top="67.117935">
-                            <Viewbox.RenderTransform>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
+                        <TextBlock x:Name="MusicAndVisualsTextBlock" Canvas.Left="103.372876" Canvas.Top="67.117935" Text="Music/Visuals">
+                            <TextBlock.RenderTransform>
                                 <RotateTransform Angle="72"/>
-                            </Viewbox.RenderTransform>
-                            <TextBlock Text="Music/Visuals"/>
-                        </Viewbox>
+                            </TextBlock.RenderTransform>
+                        </TextBlock>
                     </Canvas>
                     <!-- Each marker lies on its wedge's bisector, with a small gap from the rim. -->
                     <Ellipse x:Name="MathematicsCircle" Fill="{StaticResource MathematicsBrush}" Canvas.Left="253.730450" Canvas.Top="-2.064473"/>
@@ -203,6 +196,7 @@
                     </Style>
                 </Grid.Resources>
                 <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
@@ -304,6 +298,12 @@
                 </StackPanel>
                 <TextBlock x:Name="SettingsStatus" Grid.Row="12" Grid.ColumnSpan="3"
                            Margin="4,8,4,0" TextWrapping="Wrap"/>
+                <StackPanel Grid.Row="13" Grid.ColumnSpan="3" Orientation="Horizontal" Margin="4,12,4,0">
+                    <Button x:Name="BackButton" Content="Back" IsEnabled="False"
+                            Click="Back_Click" Padding="12,5" Margin="0,0,8,0"/>
+                    <Button x:Name="NextButton" Content="Next"
+                            Click="Next_Click" Padding="12,5"/>
+                </StackPanel>
             </Grid>
         </ScrollViewer>
         <UniformGrid Columns="2" Width="400" HorizontalAlignment="Center"
