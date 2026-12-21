@@ -26,6 +26,7 @@ namespace AgiGraph
         private int TotalSteps => revealSteps.Length * 4;
         private int visibleStepCount;
         private bool isStepAnimating;
+        private Storyboard? activeStoryboard;
         private string WindowSettingsPath => System.IO.Path.Combine(
             System.IO.Path.GetDirectoryName(settingsPath)!, "window.json");
 
@@ -104,6 +105,44 @@ namespace AgiGraph
 
         private void Back_Click(object sender, RoutedEventArgs e) => AnimateStep(forward: false);
 
+        private void SkipAnimations_Click(object sender, RoutedEventArgs e)
+        {
+            isStepAnimating = true;
+            var storyboard = activeStoryboard;
+            // Invalidate pending completion callbacks before removing the animation.
+            activeStoryboard = null;
+            storyboard?.Remove(this);
+
+            static void Finish(UIElement element, DependencyProperty property, double value)
+            {
+                element.BeginAnimation(property, null);
+                element.SetValue(property, value);
+            }
+
+            foreach (var subject in revealSteps)
+            {
+                Finish(subject.Wedge, OpacityProperty, 1);
+                Finish(subject.Label, OpacityProperty, 1);
+                Finish(subject.Circle, OpacityProperty, 1);
+                Finish(subject.MarkerSlider, Slider.ValueProperty, sliderSettings[subject.MarkerSlider]);
+                Finish(subject.RadiusSlider, Slider.ValueProperty, sliderSettings[subject.RadiusSlider]);
+                Finish(growthWedges[subject.RadiusSlider], OpacityProperty, 1);
+            }
+
+            visibleStepCount = TotalSteps;
+            isStepAnimating = false;
+            UpdateNavigation();
+        }
+
+        private void UpdateNavigation()
+        {
+            BackButton.IsEnabled = !isStepAnimating && visibleStepCount > 0;
+            NextButton.IsEnabled = !isStepAnimating && visibleStepCount < TotalSteps;
+            SkipAnimationsButton.IsEnabled = isStepAnimating || visibleStepCount < TotalSteps;
+            foreach (var slider in defaultSliderValues.Keys)
+                slider.IsEnabled = !isStepAnimating;
+        }
+
         private void AnimateStep(bool forward)
         {
             if (isStepAnimating || (forward ? visibleStepCount == TotalSteps : visibleStepCount == 0))
@@ -119,7 +158,8 @@ namespace AgiGraph
                 {
                     From = (double)element.GetValue(property),
                     To = target,
-                    Duration = TimeSpan.FromSeconds(0.5)
+                    Duration = TimeSpan.FromSeconds(
+                        stepIndex < revealSteps.Length || (stepIndex - revealSteps.Length) % 3 == 0 ? 0.5 : 1)
                 };
                 Storyboard.SetTarget(animation, element);
                 Storyboard.SetTargetProperty(animation, new PropertyPath(property));
@@ -158,28 +198,24 @@ namespace AgiGraph
                 }
             }
 
-            BackButton.IsEnabled = false;
-            NextButton.IsEnabled = false;
-            foreach (var slider in defaultSliderValues.Keys)
-                slider.IsEnabled = false;
+            activeStoryboard = storyboard;
+            UpdateNavigation();
             bool completionHandled = false;
             storyboard.Completed += (_, _) =>
             {
                 // Removing the storyboard can trigger another completion notification.
                 // Commit each navigation step only once.
-                if (completionHandled)
+                if (completionHandled || activeStoryboard != storyboard)
                     return;
                 completionHandled = true;
 
                 foreach (var (element, property, value) in finalValues)
                     element.SetValue(property, value);
+                activeStoryboard = null;
                 storyboard.Remove(this);
                 visibleStepCount += forward ? 1 : -1;
                 isStepAnimating = false;
-                BackButton.IsEnabled = visibleStepCount > 0;
-                NextButton.IsEnabled = visibleStepCount < TotalSteps;
-                foreach (var slider in defaultSliderValues.Keys)
-                    slider.IsEnabled = true;
+                UpdateNavigation();
             };
             storyboard.Begin(this, isControllable: true);
         }

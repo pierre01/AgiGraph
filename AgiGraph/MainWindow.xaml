@@ -302,7 +302,9 @@
                     <Button x:Name="BackButton" Content="Back" IsEnabled="False"
                             Click="Back_Click" Padding="12,5" Margin="0,0,8,0"/>
                     <Button x:Name="NextButton" Content="Next"
-                            Click="Next_Click" Padding="12,5"/>
+                            Click="Next_Click" Padding="12,5" Margin="0,0,8,0"/>
+                    <Button x:Name="SkipAnimationsButton" Content="Skip animations"
+                            Click="SkipAnimations_Click" Padding="12,5"/>
                 </StackPanel>
             </Grid>
         </ScrollViewer>
