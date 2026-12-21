@@ -334,6 +334,7 @@ namespace AgiGraph
                 slider.Value = value;
             }
 
+            SaveSettingsButton.IsEnabled = true;
             SettingsStatus.Text = "Defaults restored. Save settings to use them at startup.";
         }
 
