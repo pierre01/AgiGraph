@@ -1,62 +1,89 @@
 
-The truth about AGI and the lies that made it a mirage
+The current state of AGI and why it is still disputed.
 
-I can still hear my kids screaming in the back of the car "Are we there yet?" as we drove to the beach. I can still hear the echo of my own voice, "No, not yet." The long coastal road, made it an even more torturing mirage, waves and beaches were at an arm's length.
+I can still hear my kids screaming in the back of the car "Are we there yet?" as we drove to the beach. I can still hear the echo of my own voice, "Soon, soon." The long coastal road, made it an even more torturing mirage, waves and beaches were at an arm's length.
 
-AGI, Artificial General Intelligence, is a mirage. Everyone agrees, Elon Musk said it too, we are in the singularity (point at which technological progress, driven by recursively self-improving AI, becomes so rapid and unpredictable that human control or comprehension is lost.).
+AGI, Artificial General Intelligence, also feels like a mirage, that forever stretching hallway dolly zoom, we see in movies. 
+On the other end, everyone agrees, Elon Musk said it, we are in the singularity. (point at which technological progress, driven by recursively self-improving AI, becomes so rapid and unpredictable that human control or comprehension is lost.).
 
-But Interestingly, AGI was supposed to be its precursor, strangely stays defensively unachieved.
+Strangely, AGI, the obvious Singularity precursor, stays defensively unachieved. [sigh]
 
-Let me address the simplicity of the AGI definition, and the stupidity behind the disagreements of its definition.
+Let me address the simplicity of the AGI definition, and the reason behind the disagreements of its definition.
 
-The Original AGI definition
+The Original AGI definitions
 
-Turing Definition. by Alan Turing, 1950, in his paper "Computing Machinery and Intelligence" (Mind 59:433-460). He proposed a test for machine intelligence, now known as the Turing Test.	 
+Alan Turing, in his 1950 paper "Computing Machinery and Intelligence" proposed a test for machine intelligence:	 
 
-A machine that can converse indistinguishably from a human.
+"A machine that can converse indistinguishably from a human."
+
 This was the Turing Test, a step passed years ago  (officially in a large scientific study at UCSD in 2023, and unofficially by many AI systems before that).
 
-This definition was passed years ago (Turing Test).
+Then there is the more modern definition, which is the one most often cited in the literature, and it comes from Shane Legg, one of the founders of DeepMind, in his 2008 PhD thesis.
 
-Legg's definition : This definition came from Shane Legg, one of the founders of DeepMind, in his 2008 PhD thesis. It is a more formal definition of intelligence, and it is the one that is most often cited in the literature.
+Legg's definition is a more formal definition of intelligence.
 
-Intelligence measures an agent's ability to achieve goals in a wide range of environments.
+"Intelligence measures an agent's ability to achieve goals in a wide range of environments."
 
-This is where we are going to start from.
+Before we look at the other twists on AGI, let's Use Legg's definition.
 
-For this example I will use a subset of Domains/Environment Capabilities/Achievements - so I picked some subjects to compare:
+For this example I will use a subset of Domains/Environments and Capabilities/Achievements - so I picked some subjects to compare:
 
-"Mathematics, Computer Science, Language, Law, Biology, Economics, History, Geography, Craft & Trade, Music & visuals"
+"Mathematics, Computer Science, Linguistics and languages, Law, Biology, Economics, History, Geography, Craft & Trade, Music & visuals"
 
-The circle we created would correspond to the "wide range of environments" in Legg's definition. The more domains we add, the more complete the circle becomes. Let's imagine that circle is like the knowledge of a polymath or renaissance man, a well rounded person [chuckle].
+The circle displayed  would correspond to the "wide range of domains" in Legg's definition. The more domains we add, the more complete the circle becomes. Let's imagine that circle is like the knowledge of a polymath or renaissance man, a well rounded person [chuckle].
 
-We will contrast it with human experts in those domains, as well as the current state of AI in those domains, and see how they compare.
-Now let's look at the experts in each of the domains and see how they compare to our polymath renaissance man.
+We will contrast it with human experts in those domains, and against the current state of AI in those same domains, and see how they compare.
 
-Mathematics: is a subject with its own language, and experts who dedicate their life researching a particular conjecture.
-So an expert in mathematics is someone who has spent years studying and researching a particular area of mathematics, and has a deep understanding of the subject. He will rank higher than our polymath.
 
-Computer science:
- is a subject with many languages, levels of expertises and touch most domains. Experts, know an average of 7 languages, and have a deep understanding of subjects parsing, compilers, algorithms, architectures, networks, and more.
-
-Linguistics and languages: grammar, etymology and translation across dozens of languages... 
-
-Law: Subspecialties
-
-Mathematics: excellent at competition problems and proofs in known territory, stronger everyday at research-level conjectures. (By the end of 2024 solved conjectures by humans were 119 (since 1880, most of they were a lifetime research) In a single year in 2025 it goes up to 184 and then 2026: 333 more than humans solved since 1880 )
+Mathematics: 
+	Human experts’ advantages: Human mathematicians still lead in conceptual insight, elegant exposition, theory-building, and choosing which questions matter. They provide the judgment to interpret long or novel proofs, extract deeper understanding, and guide the field’s direction—areas where AI’s rapid output often remains opaque or incomplete without human refinement.
+	AI’s advantages: AI has dramatically accelerated problem-solving and formalization in 2026, solving numerous long-standing open problems (including claimed proofs of the Riemann hypothesis and formalizations of Fermat’s Last Theorem), matching or exceeding elite contest performance, and conducting massive parallel searches and literature synthesis at superhuman scale and speed. (By the end of 2024 solved conjectures by humans were 119 (since 1880, most of they were a lifetime research) In a single year in 2025 it goes up to 184 and then 2026: 333 more than humans solved since 1880 )
 
 Computer science:
- possibly its best field, both in theory and in practice.
-Linguistics and languages: grammar, etymology and translation across dozens of languages; weaker in low-resource languages. (fluent in 150 languages with a grammar of 200K concepts (words)   
-Law: strong on doctrine, reasoning and drafting, but can misstate or invent case citations.
+	Human experts’ advantages: Human computer scientists still lead in systems architecture, long-term design judgment (“software taste”), verification and comprehension of complex codebases, security and reliability oversight, and choosing novel research directions. They remain essential for integrating AI outputs into real-world constraints, debugging subtle failures, and maintaining accountability where pure generation creates comprehension debt.	
+	AI’s advantages: AI generates, debugs, and refactors code at extraordinary speed and scale, achieving near-human or superhuman performance on software-engineering benchmarks (SWE-bench variants) and producing major theoretical results in algorithms and complexity. It acts as a powerful force-multiplier for implementation, agentic workflows, and rapid iteration when human direction and review stay central. The excellent performance of AI in this field is also due to its excellent handling of language (NLP) allowing it to translate requirements to code with ease due to the fact that it is a subject that can be easily represented in a formal way, and the knowledge is mostly written down and can be checked symbolically.
 
+Linguistics and languages: (grammar, etymology and translation)  
+	Human experts’ advantages: Experts in the field are fluent in sometimes in up to 10 languages, and have a deep understanding of the structure and history of those languages, strong in voice translations, But AI catches up using prosody analysis. 
+	AI’s advantages: AI is fluent in 150 languages with a grammar of 200K concepts (words) but weaker in low-resource languages ( 7000 languages exist) and can miss subtle nuances in some languages e.g. Languages that have no neutral, or languages where the gender has to be inferred by the context. AI still though its complex matrinx of concept relations translate better than most humans, and can translate between languages that are not directly related, e.g. Chinese to Spanish.
 
+Law: 
+	Human experts’ advantages: Human lawyers still lead in strategic judgment, client counseling, negotiation, advocacy, and ethical accountability. They interpret ambiguous or novel situations, integrate human context and stakeholder dynamics, and bear full professional responsibility for advice and filings—critical because AI outputs can contain subtle errors or fabrications that require verification. Also AI never argued cases in court, especially with a Jury, and has no experience in the courtroom. 
+	AI’s advantages: AI matches or exceeds typical performance on many structured legal tasks such as contract review and clause extraction, document summarization, legal research retrieval, and rule-to-fact application on benchmarks. It operates at high speed and scale for first drafts, due diligence, and bulk analysis, serving as a strong force-multiplier when outputs are carefully supervised.
+
+Biology: 
+	Human experts’ advantages: Human experts still lead in causal insight, multi-scale integration, novel experimental design, and judgment on messy or data-scarce biology. They provide embodied bench skill, interpret unexpected results, and oversee the full discovery-to-application loop, including ethical direction.
+	AI: AI matches or exceeds individual experts on structure prediction, genomic analysis, protocol troubleshooting, and large-scale candidate generation. It works at superhuman speed, compresses early discovery, and increasingly closes defined experimental loops as a force-multiplier.
+
+Economics and finance: 
+	Human experts’ advantages: Human economists and finance professionals still lead in coherent theoretical judgment, causal reasoning under ambiguity, policy design, risk assessment in novel regimes, and ethical or regulatory oversight. They integrate institutional knowledge, narrative coherence, and adaptive interpretation when data or models break down, remaining essential for high-stakes decisions where pure statistical pattern-matching falls short.
+	AI’s advantages: AI excels at rapid data processing, earnings and market forecasting, real-time nowcasting, quantitative modeling, and large-scale scenario generation, often matching or approaching elite human performance on structured prediction tasks. It serves as a powerful force-multiplier for analysis, automation, and alternative projections when human oversight preserves accountability and contextual judgment.
+
+History: 
+	Human experts’ advantages: Human historians still lead in source criticism, chronological and contextual sensitivity, and interpretive judgment. They weigh contradictory or incomplete evidence, recognize absences and biases, avoid presentism, and navigate complex historiographical debates—areas where current models score poorly on expert research benchmarks and frequently produce plausible but flawed analyses.
+	AI’s advantages: AI excels at large-scale pattern recognition, factual retrieval across vast corpora, and practical tasks such as transcription, translation, OCR, entity extraction, and connecting scattered archival clues. It accelerates quantitative analysis and can generate useful first drafts or hypotheses when carefully supervised, acting as a strong research assistant rather than an independent interpreter.
+
+Geography and spatial reasoning: 
+	Human experts’ advantages: Human geographers still lead in field observation, qualitative interpretation of place, multi-scalar human–environment reasoning, and judgment on contested or context-dependent issues. They integrate embodied local knowledge, theoretical frameworks, and ethical considerations—areas where AI often lacks true spatial understanding, produces topographic or topological errors, and reflects geographic biases in training data.
+	AI’s advantages: AI excels at large-scale pattern recognition in remote sensing and Earth observation, automated feature extraction, geospatial foundation modeling, and accelerating GIS workflows through agentic systems. It enables rapid spatial analysis, predictive mapping, and natural-language queries over vast datasets, serving as a powerful force-multiplier for quantitative and computational geography when guided by human expertise.
+
+Music and the visual arts: 
+	Human experts’ advantages: Human musicians and visual artists still lead in emotional depth, long-form structural development, embodied performance, cultural nuance, and intentional originality. They exercise aesthetic judgment, integrate personal experience and material process, and create works whose value often rests on human authorship, live presence, and meaning that pure statistical generation has not matched.
+	AI’s advantages: AI generates high-quality images, music, and stylistic variations at extraordinary speed and scale, enabling rapid ideation, stem separation, arrangement assistance, and professional-level short-form or mainstream production. It functions as a powerful co-creative tool for iteration and accessibility when human direction, selection, and editing remain central.
+
+Local and tacit knowledge: 
+	Human experts’ advantages: Human practitioners still hold a clear lead in embodied, sensorimotor, and context-sensitive tacit knowledge—the “feel,” timing, and situational judgment developed through apprenticeship, practice, and direct interaction with materials, tools, and local conditions. This know-how is rarely written down, resists full codification, and remains essential for detecting when something is wrong, adapting to unique physical realities, and transferring skill to others.
+	AI’s advantages: AI is increasingly useful for capturing, organizing, and retrieving partially externalized tacit knowledge—through interviews, logs, videos, or expert behavior—and for supporting training via simulation, AR guidance, or digital mentors. It accelerates access to documented procedures and can help preserve tribal knowledge at scale, but it still depends on human embodiment and oversight for true craft performance and novel physical judgment.
+
+Now the twisted definitions of AGI, and the reason why it is still disputed.
 
 OpenAI / Microsoft AGI agreement
 
 The economic definition — "highly autonomous systems that outperform humans at most economically valuable work" — was written by OpenAI itself, first published in its charter in April 2018. It then appeared verbatim in the 2019 Microsoft-OpenAI partnership agreement, which only became public in 2026 as a trial exhibit in the Musk v. Altman case.
+The ambiguity of rights and responsibilities. AI is not recognized as a legal person, and the agreement does not clarify whether OpenAI or Microsoft would be liable for harm caused by an AGI system. It also does not address whether AGI systems would have any rights or protections under the law.
 
-The ambiguity of economic value
+The ambiguity of economic value parameters. The agreement does not define what constitutes "economically valuable work," leaving it open to interpretation. This could lead to disputes over whether an AGI system is meeting the criteria for economic value, and whether it is outperforming humans in that regard.
+
 Consider an AI that independently discovers a fundamental mathematical principle. Its economic value might not become apparent for another fifty years.
 
 Number theory, for instance, was pursued for centuries largely for its intellectual significance before becoming foundational to modern cryptography.
@@ -70,34 +97,27 @@ This introduces several additional variables into the definition of AGI:
 - Granularity bias: whether protein folding is considered one task or millions of distinct problems.
 - Attribution bias: whether economic value is attributed to the original discovery or its subsequent commercialization.
 - Societal bias: whether unpaid caregiving, education, ethical reasoning and other socially valuable activities receive adequate recognition.
+
 The mathematical weakness of the definition
 
+An artificial intelligence could intellectually outperform physicians, lawyers, architects and financial advisers while remaining institutionally prohibited from independently exercising their professions.
+
+If the recognition of general intelligence depends on demonstrating autonomous economic performance, should we first establish the legal and institutional conditions under which such autonomy can be exercised?
+
+Otherwise, we risk creating a definition of intelligence whose fulfillment depends on permissions controlled by the very institutions responsible for recognizing it.
+
+Where it strangely fails:
+The SETI protocols to detect Alien intelligent species, are based on the assumption that intelligence is a universal property of life, 
+
+SETI would consider AI as an intelligent species.
+
+What do I think? 
+Well, there are standardised tests for Intelligence one is IQ, and In this space AI passes humans.
+
+So. what is the true missing link that makes humans dispute the definition. It is not the economics value generated by AI, which would colapse the economics of all the domains challenged.
+
+The true Challenge, is Embodiment. Without a body, AI cannot interact with the world in a human-like way. It cannot experience the world through senses, manipulate objects, or engage in physical activities. This lack of embodiment limits its ability to fully understand and navigate the complexities of the physical world. and for humans makes AI fugazi. 
+
+AGI has been achieved, but it is just like The philosopher Plato's Allegory of the Cave, It sees shadows, but i has not gone out of the cave to see the real world, and for humans it is .
+
 But the counter is that AGI was never meant to be a polymath test. It was meant to be a generalist test — a system that can pick up a new domain it wasn't trained on and get competent fast, the way a human does.
-
-
-Strongest
-
-Mathematics: excellent at competition problems and proofs in known territory, stronger everyday at research-level conjectures. (By the end of 2024 solved conjectures by humans were 119 (since 1880, most of they were a lifetime research) In a single year in 2025 it goes up to 184 and then 2026: 333 more than humans solved since 1880 )
-Computer science: possibly its best field, both in theory and in practice.
-Linguistics and languages: grammar, etymology and translation across dozens of languages; weaker in low-resource languages. (fluent in 150 languages with a grammar of 200K concepts (words)   
-Law: strong on doctrine, reasoning and drafting, but can misstate or invent case citations. (and no trial jury experience)
-Medicine (knowledge): passes licensing exams and is strong on diagnostic reasoning from textbook cases.
-Philosophy: knows the arguments, traditions and positions in depth, and lays out the shape of a debate well.
-
-Solid but uneven
-
-Physics: good at standard problems and concepts; it stumbles on careful physical intuition such as the sign of a quantity, a hidden assumption, or a limiting case.
-Chemistry: fine on theory; weaker on the details of reaction mechanisms and anything that depends on spatial structure.
-Biology: broad and fluent, though the field changes quickly and the model's knowledge freezes at its cutoff date. (experimental lacking)
-Economics and finance: strong on models and theory; forecasting is no better than an expert's.
-History: wide coverage of major events; more errors on obscure dates, names and local history, and a Western-centric slant.
-
-Weakest
-
-Geography and spatial reasoning: knows facts, but is poor at mental maps, routes and relative positions.
-Experimental and lab sciences: knows the protocols, not how they behave at the bench.
-Music and the visual arts: fine on theory and history, limited at judging or making work with real aesthetic depth.
-Local and tacit knowledge: craft, trade know-how, and anything rarely written down. (Lack of embodiment)
-Recent knowledge: anything after its training cutoff unless it can search.
-
-The pattern: AI is strongest where knowledge is mostly written down and can be checked symbolically, and weakest where it lives in bodies, places, practice and taste. That echoes your domain-driven-design point. It handles the explicit language of a field well, but the tacit language experts share only with each other is still mostly out of reach.
