@@ -1,52 +1,78 @@
-The current state of AGI and why it is still disputed.
+The current state of <emphasis>AGI</emphasis>, and why it is still disputed. [long-pause]
 
-I can still hear my kids screaming in the back of the car: "Are we there yet?" [pause] as we drove to the beach. I can still hear the echo of my own voice: "Soon... soon." [long-pause] The long coastal road made it an even more torturing mirage—waves and beaches were at an arm's length, yet forever just out of reach.
+I can still hear my kids screaming in the back of the car as we drove to the beach.: "Are we there yet?" [pause]  I can still hear the echo of my own voice: Soon... <whisper>soon.</whisper> [long-pause] The long coastal road made it an even more torturing mirage [pause] waves and beaches were at an arm's length, yet forever just out of reach.
 
-<emphasis>AGI</emphasis>, Artificial General Intelligence, feels exactly like that mirage. That forever-stretching hallway, the dolly zoom we see in movies. [pause]
+<emphasis>AGI</emphasis>, Artificial General Intelligence, feels exactly like that mirage. [pause] That forever-stretching hallway, the dolly zoom we see in movies. [pause]
 
-On the other end, many leaders say we've already arrived. Elon Musk has said it: we are in the <emphasis>Singularity</emphasis>—the point at which technological progress, driven by recursively self-improving AI, becomes so rapid and unpredictable that human control or comprehension is lost. [long-pause]
+On the other end, many leaders say we've already arrived. Elon Musk has said it: we are in the <emphasis>Singularity</emphasis>. [pause] The point at which technological progress, driven by recursively self-improving AI, becomes so rapid and unpredictable that human control or comprehension is lost. [long-pause]
 
-Strangely, <emphasis>AGI</emphasis>, the obvious precursor to that singularity, stays defensively unachieved. [sigh]
+Strangely, AGI</emphasis>, the obvious precursor to that singularity, stays defensively unachieved. [long-pause]
 
-Let me address the simplicity of the original AGI definitions, and the reason behind the disagreements—how humans have twisted and evolved them.
+Let me address the simplicity of the original AGI definitions, and the reason behind the disagreements—how humans have twisted and evolved them.[long-pause]
 
-Alan Turing, in his 1950 paper, proposed a test for machine intelligence: a machine that can converse indistinguishably from a human. [pause] This was the Turing Test. Early large studies at UCSD in 2025 with GPT-4 at 73 percent win rates against humans. A step long passed in practice.
+<emphasis>Alan Turing</emphasis>, in his 1950 paper, proposed a test for machine intelligence: [pause] A machine that can converse indistinguishably from a human. [pause] This was the Turing Test. [pause] In a 2025 UCSD study, a persona-prompted GPT-4.5 was judged human 73 percent of the time: in that test, the AI seemed more human than the humans. [pause] But the Turing test asks whether a machine can pass for one of us. [pause] AGI asks what a machine can do. [pause] A mind could succeed at either and fail at the other.  [pause]  So the Turing Test, although a useful benchmark, is not a sufficient definition of AGI. [long-pause]
 
-Then there is the more formal definition from Shane Legg, one of the founders of DeepMind, in his 2007-2008 work. [pause] <slow>Intelligence measures an agent's ability to achieve goals in a wide range of environments.</slow> [pause]
+Then there is the more widely accepted definition, from Shane Legg, one of the founders of DeepMind, in his 2007-2008 work. [pause] <slow>Intelligence measures an agent's ability to achieve goals in a wide range of environments.</slow> [pause]
+And this definition, with the knowledge from the Turing Test (an already a measured predicate), becomes a more formal definition of AGI. [pause] This is where we are starting, on solid grounds [long-pause]
 
-Imagine a circle of domains—Mathematics, Computer Science, Linguistics and languages, Law, Biology, Economics, History, Geography, Craft and Trade, Music and Visuals. The more domains filled, the more complete the circle becomes, like the knowledge of a polymath, a Renaissance person. [chuckle]
+Imagine a circle of domains, [long-pause] Mathematics, [long-pause] Computer Science, [long-pause] Linguistics and languages, [long-pause] Law, [long-pause] Biology, [long-pause] Economics and finance, [long-pause] History, [long-pause] Geography and spatial reasoning, [long-pause] Craft and Trade. (tacit knowledge), [long-pause] Music and the visual arts. [long-pause] This is a sample of domains, not unlike the knowledge of a polymath, a Renaissance person although for this demo we reduced it. [chuckle]
 
-We contrast human experts against the current state of AI in those same domains.
+Now, let's look at human experts in those same domains.
+[long-pause]
+[long-pause]
+In Mathematics[long-pause], human experts still lead in conceptual insight, elegant exposition, theory-building, and choosing which questions matter. They provide the judgment to interpret long or novel proofs and guide the field’s direction. [pause] AI has dramatically accelerated mathematical problem-solving and the formalization of proofs. In 2026, AI systems, working alongside human mathematicians and sometimes independently, produced formally verified proofs of major open problems, including a Lean-verified proof of the Riemann Hypothesis. In just two years, the number of resolutions of selected open mathematical problems rivaled the cumulative total recorded over the preceding 145 years.
+[long-pause]
+[long-pause]
+In Computer Science [long-pause], human experts still lead in systems architecture, long-term design judgment—“software taste”—verification and comprehension of complex codebases, security oversight, and choosing novel research directions. They remain essential for integrating outputs into real-world constraints and maintaining accountability. [pause] AI generates, debugs, and refactors code at extraordinary speed and scale, achieving near-human or superhuman performance on software-engineering benchmarks. It acts as a powerful force-multiplier for implementation and rapid iteration when human direction and review stay central. Its strength here also comes from excellent language handling, translating requirements to code with ease in formal domains.
+[long-pause]
+[long-pause]
+In Linguistics and languages [long-pause], human experts are often fluent in up to ten languages, with deep understanding of structure, history, and subtle nuances, remaining strong in voice and prosody. [pause] AI is fluent across 150 languages with a vast matrix of concept relations, often translating better than most humans between unrelated languages such as Chinese to Spanish. It is weaker in low-resource languages and can miss subtle nuances, such as languages without neutral gender or where gender must be inferred from context, though prosody analysis is closing the gap.
+[long-pause]
+[long-pause]
+In Law[long-pause], human experts still lead in strategic judgment, client counseling, negotiation, advocacy, and ethical accountability. They interpret ambiguous situations, integrate human context, and bear full professional responsibility—especially in the courtroom with juries. [pause] AI matches or exceeds typical performance on structured legal tasks such as contract review, clause extraction, document summarization, and legal research. It operates at high speed and scale for first drafts and bulk analysis, serving as a strong force-multiplier when carefully supervised.
+[long-pause]
+[long-pause]
+In Biology [long-pause], human experts still lead in causal insight, multi-scale integration, novel experimental design, and judgment on messy or data-scarce problems. They provide embodied bench skill and oversee the full discovery-to-application loop. [pause] AI matches or exceeds individual experts on structure prediction, genomic analysis, protocol troubleshooting, and large-scale candidate generation. It works at superhuman speed, compresses early discovery, and increasingly closes defined experimental loops as a force-multiplier.
+[long-pause]
+[long-pause]
+In Economics and finance [long-pause], human experts still lead in coherent theoretical judgment, causal reasoning under ambiguity, policy design, risk assessment in novel regimes, and ethical oversight. They integrate institutional knowledge when data or models break down. [pause] AI excels at rapid data processing, earnings and market forecasting, real-time nowcasting, quantitative modeling, and large-scale scenario generation. It serves as a powerful force-multiplier for analysis and alternative projections when human oversight preserves accountability.
+[long-pause]
+[long-pause]
+In History [long-pause], human experts still lead in source criticism, chronological and contextual sensitivity, and interpretive judgment. They weigh contradictory evidence, recognize absences and biases, and navigate complex historiographical debates. [pause] AI excels at large-scale pattern recognition, factual retrieval across vast corpora, and practical tasks such as transcription, translation, OCR, and connecting scattered archival clues. It accelerates quantitative analysis and generates useful first drafts when carefully supervised, acting as a strong research assistant.
+[long-pause]
+[long-pause]
+In Geography and spatial reasoning [long-pause], human experts still lead in field observation, qualitative interpretation of place, multi-scalar human–environment reasoning, and judgment on contested issues. They integrate embodied local knowledge and theoretical frameworks. [pause] AI excels at large-scale pattern recognition in remote sensing and Earth observation, automated feature extraction, geospatial foundation modeling, and accelerating GIS workflows. It enables rapid spatial analysis and natural-language queries over vast datasets as a force-multiplier when guided by human expertise.
+[long-pause]
+[long-pause]
+In Music and the visual arts[long-pause], human experts still lead in emotional depth, long-form structural development, embodied performance, cultural nuance, and intentional originality. They exercise aesthetic judgment and create works whose value often rests on human authorship and live presence. [pause] AI generates high-quality images, music, and stylistic variations at extraordinary speed and scale, enabling rapid ideation, stem separation, and professional-level short-form production. It functions as a powerful co-creative tool when human direction, selection, and editing remain central.
+[long-pause]
+[long-pause]
+In local and tacit knowledge[long-pause], human practitioners still hold a clear lead in embodied, sensorimotor, and context-sensitive know-how—the “feel,” timing, and situational judgment developed through apprenticeship and direct interaction with materials and tools. This resists full codification. [pause] AI is increasingly useful for capturing, organizing, and retrieving partially externalized tacit knowledge through interviews, logs, or videos, and for supporting training via simulation or digital mentors. It accelerates access to documented procedures, but still depends on human embodiment and oversight for true craft performance and novel physical judgment.
+[long-pause]
+[long-pause]
+Now, the twisted definitions of AGI [long-pause], and why AGI is still disputed.
+[long-pause]
 
-In Mathematics, human experts still lead in conceptual insight, elegant exposition, theory-building, and choosing which questions matter. They provide the judgment to interpret long or novel proofs and guide the field’s direction. [pause] AI has dramatically accelerated problem-solving and formalization. In 2026, AI systems working with human mathematicians produced formally verified proofs of major open problems, including a Lean-verified proof of the Riemann Hypothesis, matching or exceeding elite contest performance while conducting massive parallel searches at superhuman scale and speed.
+How AGI redefined by Microsoft and OpenAI contract...
+[long-pause]
 
-In Computer Science, human experts still lead in systems architecture, long-term design judgment—“software taste”—verification and comprehension of complex codebases, security oversight, and choosing novel research directions. They remain essential for integrating outputs into real-world constraints and maintaining accountability. [pause] AI generates, debugs, and refactors code at extraordinary speed and scale, achieving near-human or superhuman performance on software-engineering benchmarks. It acts as a powerful force-multiplier for implementation and rapid iteration when human direction and review stay central. Its strength here also comes from excellent language handling, translating requirements to code with ease in formal domains.
+Open AI quickly kidnapped the definition of AGI under the premises of the contract they had with microsoft for mutual arrangements One being ending some part of it when AGI was reached.
+[long-pause]
 
-In Linguistics and languages, human experts are often fluent in up to ten languages, with deep understanding of structure, history, and subtle nuances, remaining strong in voice and prosody. [pause] AI is fluent across 150 languages with a vast matrix of concept relations, often translating better than most humans between unrelated languages such as Chinese to Spanish. It is weaker in low-resource languages and can miss subtle nuances, such as languages without neutral gender or where gender must be inferred from context, though prosody analysis is closing the gap.
+OpenAI’s charter from 2018 defined AGI as <emphasis>“highly autonomous systems that outperform humans at most economically valuable work.” </emphasis> [pause] This exact phrasing appeared in the Microsoft-OpenAI partnership agreements that became public in the Musk v. Altman case. [pause]
+[long-pause]
 
-In Law, human experts still lead in strategic judgment, client counseling, negotiation, advocacy, and ethical accountability. They interpret ambiguous situations, integrate human context, and bear full professional responsibility—especially in the courtroom with juries. [pause] AI matches or exceeds typical performance on structured legal tasks such as contract review, clause extraction, document summarization, and legal research. It operates at high speed and scale for first drafts and bulk analysis, serving as a strong force-multiplier when carefully supervised.
+the contracts had AGI-dependent off-ramps and conditions (especially around Microsoft losing or having limited access once AGI was reached). Those dependencies were progressively weakened in 2025 and then removed in the April 2026.
 
-In Biology, human experts still lead in causal insight, multi-scale integration, novel experimental design, and judgment on messy or data-scarce problems. They provide embodied bench skill and oversee the full discovery-to-application loop. [pause] AI matches or exceeds individual experts on structure prediction, genomic analysis, protocol troubleshooting, and large-scale candidate generation. It works at superhuman speed, compresses early discovery, and increasingly closes defined experimental loops as a force-multiplier.
+Again:[long-pause] <emphasis><slow>Systems that outperform humans at most economically valuable work.</slow></emphasis> [long-pause]
 
-In Economics and finance, human experts still lead in coherent theoretical judgment, causal reasoning under ambiguity, policy design, risk assessment in novel regimes, and ethical oversight. They integrate institutional knowledge when data or models break down. [pause] AI excels at rapid data processing, earnings and market forecasting, real-time nowcasting, quantitative modeling, and large-scale scenario generation. It serves as a powerful force-multiplier for analysis and alternative projections when human oversight preserves accountability.
-
-In History, human experts still lead in source criticism, chronological and contextual sensitivity, and interpretive judgment. They weigh contradictory evidence, recognize absences and biases, and navigate complex historiographical debates. [pause] AI excels at large-scale pattern recognition, factual retrieval across vast corpora, and practical tasks such as transcription, translation, OCR, and connecting scattered archival clues. It accelerates quantitative analysis and generates useful first drafts when carefully supervised, acting as a strong research assistant.
-
-In Geography and spatial reasoning, human experts still lead in field observation, qualitative interpretation of place, multi-scalar human–environment reasoning, and judgment on contested issues. They integrate embodied local knowledge and theoretical frameworks. [pause] AI excels at large-scale pattern recognition in remote sensing and Earth observation, automated feature extraction, geospatial foundation modeling, and accelerating GIS workflows. It enables rapid spatial analysis and natural-language queries over vast datasets as a force-multiplier when guided by human expertise.
-
-In Music and the visual arts, human experts still lead in emotional depth, long-form structural development, embodied performance, cultural nuance, and intentional originality. They exercise aesthetic judgment and create works whose value often rests on human authorship and live presence. [pause] AI generates high-quality images, music, and stylistic variations at extraordinary speed and scale, enabling rapid ideation, stem separation, and professional-level short-form production. It functions as a powerful co-creative tool when human direction, selection, and editing remain central.
-
-In local and tacit knowledge, human practitioners still hold a clear lead in embodied, sensorimotor, and context-sensitive know-how—the “feel,” timing, and situational judgment developed through apprenticeship and direct interaction with materials and tools. This resists full codification. [pause] AI is increasingly useful for capturing, organizing, and retrieving partially externalized tacit knowledge through interviews, logs, or videos, and for supporting training via simulation or digital mentors. It accelerates access to documented procedures, but still depends on human embodiment and oversight for true craft performance and novel physical judgment.
-
-Now, the twisted definitions of AGI, and why it is still disputed.
-
-OpenAI’s charter from 2018 defined AGI as “highly autonomous systems that outperform humans at most economically valuable work.” [pause] This exact phrasing appeared in the Microsoft-OpenAI partnership agreements that became public in the Musk v. Altman case. [pause]
+This clause is full of Ambiguity. has no true experimental grounds for proof.
 
 The ambiguity is real. What counts as “economically valuable work”? [pause] An AI that discovers a fundamental mathematical principle might show its economic value decades later—number theory became cryptography. There are temporal biases, commercial biases, sectoral biases, granularity biases, and societal biases around unpaid care or education. [long-pause]
 
 An artificial intelligence could intellectually outperform physicians, lawyers, and architects, yet remain institutionally prohibited from exercising those professions independently. [pause] If recognition depends on autonomous economic performance, do we first need the legal and institutional conditions for that autonomy?
 
-And then the latest twist. [pause] In September 2026, the US President signed an Executive Order renaming “Artificial Intelligence” to “Super Intelligence”—SI—across the executive branch. [pause] What was once the theoretical next step after AGI is now official terminology for the systems we already have. A further evolution—and twisting—of the language around these milestones.
+And then the latest twist.[laugh] [pause] Something that will sound ridiculous [pause], didn't help, but still true: In September 2026, the US President signed an Executive Order renaming “Artificial Intelligence” to “Super Intelligence”—SI—across the executive branch. [pause] What was once the theoretical next step after AGI is now official terminology for the systems we already have. A further evolution—and twisting—of the language around these milestones.
 
 Where it strangely fails: SETI protocols to detect alien intelligent species assume intelligence is a universal property. By those lights, current AI would qualify as an intelligent species. [chuckle]
 
@@ -56,6 +82,6 @@ So what is the true missing link that makes humans dispute the definition? It is
 
 AGI has been achieved in the cognitive sense, but it is just like Plato’s Allegory of the Cave. <soft>It sees the shadows on the wall, but it has not stepped outside the cave to see the real world.</soft> [long-pause]
 
-But the counter is that AGI was never meant to be a polymath test of every domain at expert level. It was meant to be a generalist test—a system that can pick up a new domain it wasn’t trained on and get competent fast, the way a human does. [pause]
+But the counter is that AGI was never meant to be a polymath test of every domain at expert level. It was meant to be a generalist test, a system that can pick up a new domain it wasn’t trained on and get competent fast, the way a human does. [pause]
 
 Are we there yet? [chuckle] [long-pause] The definitions keep moving. The question is no longer only “are we there yet?” but “what does ‘there’ even mean now?”
